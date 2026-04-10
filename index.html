@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita - Beranda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Portal Berita Terupdate</h1>
+        <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">🌙</button>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <nav id="nav-menu">
+        <ul>
+            <li><a onclick="showSection('beranda')" class="active">Beranda</a></li>
+            <li><a onclick="showSection('berita-terkini')">Berita Terkini</a></li>
+            <li><a onclick="showSection('politik')">Politik</a></li>
+            <li><a onclick="showSection('ekonomi')">Ekonomi</a></li>
+            <li><a onclick="showSection('olahraga')">Olahraga</a></li>
+            <li><a onclick="showSection('teknologi')">Teknologi</a></li>
+            <li><a onclick="showSection('form-pendaftaran')">Pendaftaran</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div id="beranda" class="content-section active">
+            <section>
+                <h2>Berita Utama</h2>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=400&h=250&fit=crop" alt="Berita Utama 1">
+                    <h3>Judul Berita Utama</h3>
+                    <p. </p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=250&fit=crop" alt="Berita Utama 2">
+                    <h3>Berita Kedua</h3>
+                    <p>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?w=400&h=250&fit=crop" alt="Berita Utama 3">
+                    <h3>Inovasi Teknologi Ramah Lingkungan</h3>
+                    <p>Peneliti Indonesia meluncurkan teknologi baru untuk mengurangi limbah plastik. Inovasi ini diharapkan dapat menyelamatkan ekosistem laut dari pencemaran.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/umkm.jpg" alt="Berita Utama 4">
+                    <h3>Program Pemberdayaan UMKM Mencapai Target</h3>
+                    <p>Pemerintah berhasil memberdayakan 50 ribu UMKM melalui program pelatihan dan bantuan modal. Hasil ini memberikan harapan baru bagi usaha kecil menengah di seluruh negeri.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+            </section>
+        </div>
+        <div id="form-pendaftaran" class="content-section">
+            <section>
+                <h2>Form Pendaftaran</h2>
+                <form class="registration-form">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap (Text):</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email (Email):</label>
+                        <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Kata Sandi (Password):</label>
+                        <input type="password" id="password" name="password" placeholder="Masukkan kata sandi" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="umur">Umur (Number):</label>
+                        <input type="number" id="umur" name="umur" placeholder="Masukkan umur Anda" min="13" max="120" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tanggal_lahir">Tanggal Lahir (Date):</label>
+                        <input type="date" id="tanggal_lahir" name="tanggal_lahir" required>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Daftar</button>
+                    <button type="reset" class="btn-reset">Bersihkan</button>
+                </form>
+            </section>
+        </div>
+        <div id="berita-terkini" class="content-section">
+            <section>
+                <h2>Berita Terkini</h2>
+                <article>
+                    <img src="image/kebakaran hutan.jpg" alt="Kebakaran Hutan">
+                    <h3>Kebakaran Hutan di Kalimantan Dapat Dikendalikan</h3>
+                    <p>Tim pemadam kebakaran berhasil mengendalikan api di hutan Kalimantan setelah seminggu berjuang. Penyebab kebakaran masih dalam investigasi.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/vaksinasi.jpg" alt="Vaksinasi">
+                    <h3>Pemerintah Luncurkan Program Vaksinasi Massal</h3>
+                    <p>Program vaksinasi COVID-19 diperluas ke daerah pedesaan. Target vaksinasi 70% populasi dalam waktu dekat.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/gempa bumi.webp" alt="Gempa Bumi">
+                    <h3>Gempa Bumi Ringan Terjadi di Jawa Barat</h3>
+                    <p>Gempa bumi berkekuatan 4,5 SR mengguncang Jawa Barat pagi ini. Tidak ada korban jiwa, namun warga diminta waspada.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/banjir jkt.jpg" alt="Banjir Jakarta">
+                    <h3>Banjir Jakarta Mereda, Pemulihan Dimulai</h3>
+                    <p>Setelah tiga hari banjir menggenangi sejumlah wilayah Jakarta, air mulai surut. Tim gabungan telah memulai kegiatan pembersihan dan evakuasi logistik.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/kualitas udara.jpg" alt="Kualitas Udara Jakarta">
+                    <h3>Kualitas Udara Jakarta Membaik Masuk Kategori Sedang</h3>
+                    <p>Kualitas udara Jakarta mencapai kategori sedang hingga baik dalam dua minggu terakhir berkat kebijakan pembatasan lalu lintas.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+            </section>
+        </div>
+        <div id="politik" class="content-section">
+            <section>
+                <h2>Berita Politik</h2>
+                <article>
+                    <img src="image/ktt asean.jpg" alt="KTT ASEAN">
+                    <p>Presiden Indonesia memimpin delegasi dalam Konferensi Tingkat Tinggi ASEAN. Isu-isu perdamaian dan ekonomi regional menjadi fokus utama.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/ruu.jpg" alt="RUU Pemilu">
+                    <h3>RUU Pemilu Baru Disahkan</h3>
+                    <p>DPR mengesahkan Rancangan Undang-Undang Pemilu dengan perubahan signifikan pada sistem proporsional terbuka.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/mentri luar negri.jpeg" alt="Menteri LN">
+                    <h3>Menteri Luar Negeri Kunjungi Negara Tetangga</h3>
+                    <p>Kunjungan kerja ke Malaysia membahas kerja sama bilateral dalam bidang perdagangan dan keamanan.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/sidang dpr.jpg" alt="Sidang DPR">
+                    <h3>Sidang Paripurna DPR Klarifikasi Laporan Keuangan</h3>
+                    <p>DPR mengadakan sidang paripurna untuk melakukan klarifikasi atas laporan keuangan negara tahun 2025 yang telah diaudit BPK.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/partai.jpg" alt="Pilpres 2029">
+                    <h3>Partai Politik Persiapkan Data Calon Pilpres 2029</h3>
+                    <p>Jelang perhelatan Pilpres 2029, sejumlah partai politik besar mulai mempersiapkan data dan rekomendasi calon presiden dan wakil presiden.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+            </section>
+        </div>
+        <div id="ekonomi" class="content-section">
+            <section>
+                <h2>Berita Ekonomi</h2>
+                <article>
+                    <img src="image/inflasi.jpg" alt="Inflasi">
+                    <h3>Inflasi Bulanan Turun 0,5%</h3>
+                    <p>Data BPS menunjukkan inflasi bulan ini turun signifikan, didorong oleh stabilnya harga bahan pokok.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=250&fit=crop" alt="Investasi">
+                    <h3>Investasi Asing Masuk Rp 10 Triliun</h3>
+                    <p>Sektor manufaktur dan teknologi menarik investasi besar dari negara-negara Asia Timur.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/rupiah.jpg" alt="Kurs Rupiah">
+                    <h3>Kurs Rupiah Menguat Terhadap Dolar</h3>
+                    <p>Rupiah berhasil menguat 1% berkat surplus neraca perdagangan dan kebijakan moneter Bank Indonesia.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=400&h=250&fit=crop" alt="Saham Melonjak">
+                    <h3>Indeks Harga Saham Gabungan Melonjak 2,5%</h3>
+                    <p>IHSG mengalami peningkatan signifikan didorong oleh rilis data ekonomi positif dan aliran modal asing masuk ke pasar modal Indonesia.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop" alt="Industri Telekomunikasi">
+                    <h3>Industri Telekomunikasi Genjot Investasi 5G</h3>
+                    <p>Operator seluler lokal meningkatkan investasi di infrastruktur 5G demi meningkatkan kecepatan internet dan kualitas layanan.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+            </section>
+        </div>
+        <div id="olahraga" class="content-section">
+            <section>
+                <h2>Berita Olahraga</h2>
+                <article>
+                    <img src="image/timnas indonesia.jpg" alt="Timnas Indonesia">
+                    <h3>Timnas Indonesia Menang Besar di Turnamen Internasional</h3>
+                    <p>Deskripsi berita olahraga utama. Timnas Indonesia berhasil meraih kemenangan telak dalam pertandingan melawan tim kuat dari Asia. Pertandingan ini menunjukkan performa gemilang para pemain.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/bursa transfer.jpg" alt="Transfer Pemain">
+                    <h3>Pemain Bintang Transfer ke Klub Eropa</h3>
+                    <p>Berita transfer besar di dunia sepakbola. Pemain muda berbakat dari Indonesia telah resmi bergabung dengan klub top Eropa, membuka peluang baru untuk karier internasionalnya.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/olimpic.png" alt="Olimpiade">
+                    <h3>Persiapan Olimpiade 2028: Atlet Indonesia Siap Bersaing</h3>
+                    <p>Atlet-atlet Indonesia intensif menjalani latihan untuk menghadapi Olimpiade Paris 2024. Dengan dukungan penuh dari pemerintah, harapan emas kembali tinggi.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/emas bultang.jpg" alt="Bulu Tangkis">
+                    <h3>Peraih Emas Bulu Tangkis Persembahan untuk Bangsa</h3>
+                    <p>Atlet bulu tangkis Indonesia berhasil meraih dua medali emas di ajang SEA Games. Prestasi ini membuktikan dedikasi dan kerja keras dalam latihan intensif.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/marathon.jpg" alt="Marathon">
+                    <h3>Marathon Jakarta Diikuti 15 Ribu Peserta</h3>
+                    <p>Marathon Jakarta 2026 memecahkan rekor peserta dengan 15 ribu runner dari berbagai kalangan mengikuti ajang lari tahun ini di sepanjang 21 km rute ikonik Jakarta.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+            </section>
+        </div>
+        <div id="teknologi" class="content-section">
+            <section>
+                <h2>Berita Teknologi</h2>
+                <article>
+                    <img src="image/hp.jpg" alt="Smartphone">
+                    <h3>Peluncuran Smartphone Terbaru</h3>
+                    <p>Perusahaan teknologi global meluncurkan smartphone dengan fitur AI canggih dan kamera 200MP.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="image/ai.jpg" alt="AI Indonesia">
+                    <h3>Perkembangan AI di Indonesia</h3>
+                    <p>Startup lokal berhasil kembangkan AI untuk deteksi dini penyakit, mendapat pendanaan internasional.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1567521464027-f127ff144326?w=400&h=250&fit=crop" alt="5G">
+                    <h3>5G Diperluas ke Seluruh Indonesia</h3>
+                    <p>Pemerintah targetkan jaringan 5G mencapai 100 kota besar dalam 2 tahun ke depan.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&h=250&fit=crop" alt="Cloud Computing">
+                    <h3>Cloud Computing Indonesia Tumbuh 45% Tahun Ini</h3>
+                    <p>Adopsi cloud computing di perusahaan-perusahaan Indonesia menunjukkan pertumbuhan signifikan, didorong oleh kebutuhan transformasi digital dan efisiensi operasional.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+                <article>
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=250&fit=crop" alt="Cyber Security">
+                    <h3>Indonesia Bentuk Badan Keamanan Siber Sentra</h3>
+                    <p>Pemerintah meluncurkan badan keamanan siber pusat untuk melindungi infrastruktur digital dan data warga negara dari ancaman cyber attack yang terus berkembang.</p>
+                    <a href="#">Baca Selengkapnya</a>
+                </article>
+            </section>
+        </div>
+        <aside>
+            <h3>Berita Populer</h3>
+            <div class="popular-news">
+                <div class="popular-item">
+                    <img src="image/gempa bumi.webp" alt="Gempa Terbaru">
+                    <h4><a href="#">Gempa Bumi Ringan Terjadi di Jawa Barat</a></h4>
+                    <p>Gempa berkekuatan 4,5 SR mengguncang Jawa Barat pagi ini.</p>
+                </div>
+                <div class="popular-item">
+                    <img src="image/timnas indonesia.jpg" alt="Timnas Menang">
+                    <h4><a href="#">Timnas Indonesia Menang Besar</a></h4>
+                    <p>Timnas Indonesia raih kemenangan telak di turnamen internasional.</p>
+                </div>
+                <div class="popular-item">
+                    <img src="image/inflasi.jpg" alt="Inflasi Turun">
+                    <h4><a href="#">Inflasi Bulanan Turun 0,5%</a></h4>
+                    <p>Data BPS menunjukkan inflasi turun signifikan bulan ini.</p>
+                </div>
+                <div class="popular-item">
+                    <img src="image/ai.jpg" alt="AI Indonesia">
+                    <h4><a href="#">Perkembangan AI di Indonesia</a></h4>
+                    <p>Startup lokal kembangkan AI untuk deteksi dini penyakit.</p>
+                </div>
+                <div class="popular-item">
+                    <img src="image/ktt asean.jpg" alt="KTT ASEAN">
+                    <h4><a href="#">Presiden Hadiri KTT ASEAN</a></h4>
+                    <p>Presiden Indonesia memimpin delegasi di KTT ASEAN.</p>
+                </div>
+                <div class="popular-item">
+                    <img src="image/5g.jpg" alt="5G Indonesia">
+                    <h4><a href="#">5G Diperluas ke Seluruh Indonesia</a></h4>
+                    <p>Pemerintah targetkan jaringan 5G mencapai 100 kota besar.</p>
+                </div>
+            </div>
+        </aside>
+    </main>
+    <footer>
+        <p>&copy; 2026 Portal Berita Indonesia. Semua hak dilindungi.</p>
+    </footer>
+
+    <!-- Modal untuk menampilkan berita lengkap -->
+    <div id="articleModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img id="modalImage" src="" alt="Gambar Berita">
+            <h2 id="modalTitle"></h2>
+            <p id="modalBody"></p>
+            <button id="closeModalBtn" class="close-btn">Tutup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
